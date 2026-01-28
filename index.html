@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai Culture | Brew the Royal Tradition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Corner Ornaments -->
+    <div class="corner-ornament top-left"></div>
+    <div class="corner-ornament top-right"></div>
+    <div class="corner-ornament bottom-left"></div>
+    <div class="corner-ornament bottom-right"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-background">
+            <div class="hero-gradient"></div>
+            <div id="particles-container" class="particles-container"></div>
+        </div>
+
+        <div id="hero-content" class="hero-content">
+            <!-- Logo -->
+            <div class="logo-container">
+                <div class="logo-inner">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="logo-icon">
+                        <path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"/>
+                    </svg>
+                </div>
+                <!-- Steam Effect -->
+                <div class="steam-effect">
+                    <svg width="60" height="80" viewBox="0 0 60 80">
+                        <path class="steam-path" d="M15 70 Q 25 50 15 30 Q 5 10 15 0" stroke="#d4af37" fill="transparent" stroke-width="2" />
+                        <path class="steam-path" d="M30 75 Q 40 55 30 35 Q 20 15 30 5" stroke="#d4af37" fill="transparent" stroke-width="2" />
+                        <path class="steam-path" d="M45 70 Q 55 50 45 30 Q 35 10 45 0" stroke="#d4af37" fill="transparent" stroke-width="2" />
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Title & Tagline -->
+            <div class="hero-text">
+                <h1 class="hero-title">Chai Culture</h1>
+                <div class="hero-tagline">
+                    <div class="divider"></div>
+                    <p class="tagline-text">Brew the Royal Tradition</p>
+                    <div class="divider"></div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator" style="padding-top: 3rem;">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="hero-border"></div>
+    </section>
+
+    <!-- Narrative Section -->
+    <section class="narrative-section">
+        <div class="narrative-container">
+            <!-- Content -->
+            <div class="narrative-content reveal">
+                <div class="heritage-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+                    </svg>
+                    <span class="badge-text">The Heritage</span>
+                </div>
+                <h2 class="narrative-title">
+                    A Secret From the <span class="italic-gold">Havelis</span>
+                </h2>
+                <p class="narrative-description">
+                    For centuries, the finest tea blends were guarded like royal jewels within India's aristocratic households. We've spent years perfecting the alchemy of hand-picked Assam leaves and organic spices to bring that grandeur to your morning ritual.
+                </p>
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <p class="stat-value">100%</p>
+                        <p class="stat-label">Natural Spices</p>
+                    </div>
+                    <div class="stat-box">
+                        <p class="stat-value">Royal</p>
+                        <p class="stat-label">Grade Assam</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Countdown -->
+            <div class="countdown-box reveal" style="transition-delay: 200ms;">
+                <div class="countdown-bg"></div>
+                <div class="countdown-content">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="countdown-icon">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                    <h3 class="countdown-label">Arrival Imminent</h3>
+                    <div class="countdown-timer">
+                        <div class="countdown-item">
+                            <span id="days" class="countdown-number">12</span>
+                            <span class="countdown-unit">days</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="hours" class="countdown-number">08</span>
+                            <span class="countdown-unit">hours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="mins" class="countdown-number">45</span>
+                            <span class="countdown-unit">mins</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span id="secs" class="countdown-number">12</span>
+                            <span class="countdown-unit">secs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Section -->
+    <section class="subscription-section">
+        <div class="subscription-container">
+            <div class="reveal">
+                <div class="exclusive-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                    </svg>
+                    <span class="exclusive-text">Exclusive Access</span>
+                </div>
+                <h2 class="subscription-title">
+                    Be the first to <span class="italic-text">experience</span> royalty.
+                </h2>
+                <p class="subscription-description">
+                    Join our inner circle for launch updates and a limited-edition inaugural set.
+                </p>
+            </div>
+
+            <div id="form-container" class="form-wrapper reveal" style="transition-delay: 100ms;">
+                <form id="signup-form">
+                    <div class="email-input-group">
+                        <input
+                            type="email"
+                            id="email-input"
+                            required
+                            placeholder="Your royal address (email)"
+                            class="email-input"
+                        >
+                    </div>
+                    <button type="submit" class="submit-btn">Inquire</button>
+                </form>
+                <div id="success-message" class="success-message">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#d4af37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="success-icon">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                        <polyline points="22 4 12 14.01 9 11.01"/>
+                    </svg>
+                    <p class="success-text">You have been added to the royal registry.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="brand-name">Chai Culture</span>
+                <div class="brand-location">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    <span>Rajasthan &bull; Assam &bull; Worldwide</span>
+                </div>
+            </div>
+
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Newsletter">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="20" height="16" x="2" y="4" rx="2"/>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="copyright">
+                &copy; <span id="year"></span> Chai Culture Artisanal Blends.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
